@@ -46,7 +46,7 @@
 
 
 html {
-    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('Imgs/gmt/gmt_lobby2_r8.jpg') center/cover fixed;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('assets/gmt_lobby2_r8.jpg') center/cover fixed;
     color: white;
     font-family: sans-serif;
 }
