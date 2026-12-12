@@ -1,3 +1,39 @@
+@keyframes hue-rotate {
+    0% {
+        filter: hue-rotate(0deg);
+    }
+    100% {
+        filter: hue-rotate(360deg);
+    }
+}
+@keyframes currentpage {
+    0% {
+        transform: scaleX(0)
+    }
+
+    to {
+        transform: scaleX(1)
+    }
+}
+@keyframes selected {
+    0% {
+        transform: scaleY(1)
+    }
+
+    to {
+        transform: scaleY(0)
+    }
+}
+@keyframes gradientShift {
+    0%,to {
+        background-position: 0% 50%
+    }
+
+    50% {
+        background-position: 100% 50%
+    }
+}
+
 :root {
   color-scheme: dark;
   --background: #090b10;
@@ -19,6 +55,75 @@ body {
   min-height: 100vh;
   color: var(--text);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 64px;
+    background: linear-gradient(45deg, #282c3c80, #0000);
+    padding: .5rem 1rem;
+    position: relative;
+}
+.logo {
+    position: relative;
+    height: 128px;
+    width: 128px;
+    margin-right: 1rem;
+}
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+}
+.header-left div nav a {
+    margin: 0;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: .5rem .5rem .25rem;
+    position: relative;
+    overflow: hidden;
+}
+.columns {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: .25rem;
+}
+.logo-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.logo-outline {
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation: hue-rotate 5s linear infinite;
+}
+.hoverable:before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #fff3;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform .3s ease;
+    z-index: -1;
+}
+
+.hoverable:hover:before,.hoverable:focus:before {
+    transform: scaleY(1)
 }
 
 main {
