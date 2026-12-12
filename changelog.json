@@ -42,7 +42,9 @@
     "7": [
     "Minor changes",
     "Website is now up!",
-    "changelog is now external!"
+    "changelog is now external!",
+      "added more fx to an admin command",
+      "fixed a bug where the snowball fight event wouldnt start",
     "date": "December 12, 2026"
   ]
 }
