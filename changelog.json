@@ -38,5 +38,11 @@
     "Minor changes",
     "Made Ballrace a bit easier (you now have 3 lives)",
     "fixed issues relating to sql data not saving and loading properly"
-  ]
+  ],
+    "7": [
+    "Minor changes",
+    "Website is now up!",
+    "changelog is now external!"
+    "date": "December 12, 2026"
+  ],
 }
