@@ -1,18 +1,27 @@
 {
-  "date": "November 9, 2026",
+  "date": "December 19, 2026",
   "1": [
+    "Chat System Fixes",
+    "Fixed multiple issues affecting the server's chat system, including broken word-filter initialization and errors that prevented chat messages from being processed correctly.",
+    "Restored the missing wordfilter.lua include, ensuring GTowerChat.WordFilter is properly initialized. This also restores functionality relying on entries in the word-filter table, including existing chat-related triggers.",
+    "Fixed a missing end in the PlayerSay hook that caused incorrect conditional behavior in the chat-processing pipeline.",
+    "Fixed a crash in DrunkSay caused by attempting to iterate over an uninitialized word-filter table. Added fallback handling to prevent missing replacement entries from causing errors.",
+    "Restored drunk chat functionality, including randomized word insertion and exaggerated letter repetition based on a player's blood alcohol level.",
+    "These changes restore normal chat processing while bringing back the intended drunk-chat effects and preventing the previously encountered Lua errors."
+  ],
+  "2": [
     "Semi-Major Update: New Codebase",
     "The Lobby: Deluxe Redux has received a major step forward in development with the implementation of a newer, more refined codebase. This brings the project onto a better foundation for continued development, maintenance, and future improvements.",
     "The transition replaces the previous underlying gamemode implementation with a newer codebase, allowing us to continue restoring and improving features while addressing compatibility issues and problems inherited from older versions.",
     "This update marks an important milestone for the project, bringing us closer to the original Lobby 2 Deluxe experience while giving us a more maintainable foundation to build upon."
   ],
-  "2": [
+  "3": [
     "Media Player Fixes",
     "Fixed issues affecting the in-game media players, restoring functionality that was previously broken or unreliable.",
     "Addressed problems with the media player implementation in the newer codebase, allowing players to use the media systems as intended.",
     "These fixes bring back an important part of the social experience, particularly for players spending time in condos and other shared spaces."
   ],
-  "3": [
+  "4": [
     "Minigame Voting System Fixes",
     "Fixed a long-standing issue that prevented map voting from successfully completing on the minigame servers.",
     "The gamemode servers were repeatedly entering a level-change loop, continuously overwriting the pending map change before the voting system could finish applying its selected result.",
@@ -20,7 +29,7 @@
     "Corrected the conflicting level-change behavior so that the voting system can properly complete its map selection and transition the server to the winning map.",
     "Players should now be able to vote for and play different maps as intended, rather than being restricted to the server's default map."
   ],
-  "4": [
+  "5": [
     "Changelog Improvements",
     "Reworked the changelog system to support a built-in offline changelog that remains available even when the external changelog source cannot be reached.",
     "The changelog now falls back to its locally stored entries instead of displaying an unavailable message when the online source is missing or temporarily inaccessible.",
@@ -28,23 +37,22 @@
     "Changelogs are now structured as permanent, individually browsable pages, allowing previous development updates to remain accessible instead of being overwritten by newer announcements.",
     "The built-in changelog can also be maintained directly in Lua, while the external JSON source remains optional."
   ],
-  "5": [
+  "6": [
     "General Development",
     "Continued work on restoring and stabilizing The Lobby: Deluxe following the transition to the newer codebase.",
     "Addressed compatibility problems and functionality that had been affected by differences between the previous and current gamemode implementations.",
     "Further improvements and fixes are planned as development continues. Thank you to everyone helping test the server and report issues!"
   ],
-  "6": [
-    "Minor changes",
-    "Made Ballrace a bit easier (you now have 3 lives)",
-    "fixed issues relating to sql data not saving and loading properly"
+  "7": [
+    "Minor Changes",
+    "Made Ballrace a bit easier (you now have 3 lives).",
+    "Fixed issues relating to SQL data not saving and loading properly."
   ],
-    "7": [
-    "Minor changes",
+  "8": [
+    "Minor Changes",
     "Website is now up!",
-    "changelog is now external!",
-      "added more fx to an admin command",
-      "fixed a bug where the snowball fight event wouldnt start",
-    "date": "December 12, 2026"
+    "Changelog is now external!",
+    "Added more effects to an admin command.",
+    "Fixed a bug where the snowball fight event wouldn't start."
   ]
 }
